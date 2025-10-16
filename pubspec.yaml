@@ -1,0 +1,11 @@
+name: gestion_comptes
+description: Application console pour la gestion des comptes bancaires en Dart
+version: 1.0.0
+
+environment:
+  sdk: ^3.9.4
+
+# dependencies are external packages you can import
+dependencies:
+  # none for now (we only use dart:core)
+  # example: http: ^1.0.0  ← if you ever use networking

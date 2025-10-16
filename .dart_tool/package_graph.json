@@ -1,0 +1,14 @@
+{
+  "roots": [
+    "gestion_comptes"
+  ],
+  "packages": [
+    {
+      "name": "gestion_comptes",
+      "version": "1.0.0",
+      "dependencies": [],
+      "devDependencies": []
+    }
+  ],
+  "configVersion": 1
+}
